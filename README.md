@@ -5,12 +5,12 @@ Welcome to my programming practice repository!
 
 ## Student Information
 
-- **Name:**
-- **Student ID:**
-- **Section:**
+- **Name:*Rukaiya Hossain Upoma*
+- **Student ID:*0112620686*
+- **Section:*o*
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
-- **Trimester:**
+- **Trimester:*fall 2026*
 - **Instructor:**
 
 ## About This Repository
